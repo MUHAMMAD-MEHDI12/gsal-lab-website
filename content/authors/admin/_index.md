@@ -1,24 +1,24 @@
 ---
 # Display name
-title: Nelson Bighetti
+title: Muhammad Mehdi
 
 # Full Name (for SEO)
-first_name: Nelson
-last_name: Bighetti
+first_name: Muhammad
+last_name: Mehdi
 
 # Is this the primary user of the site?
 superuser: true
 
 # Role/position
-role: Professor of Artificial Intelligence
+role: Undergraduate Research Intern
 
 # Organizations/Affiliations
 organizations:
-  - name: Stanford University
+  - name: University of the Punjab, Lahore
     url: ''
 
 # Short bio (displayed in user profile at end of posts)
-bio: My research interests include distributed robotics, mobile computing and programmable matter.
+bio: My research interests include GIS web developememt......
 
 interests:
   - Artificial Intelligence
@@ -61,7 +61,7 @@ social:
 #   link: files/cv.pdf
 
 # Enter email to display Gravatar (if Gravatar enabled in Config)
-email: ''
+email: 'geomehdi12@gmail.com'
 
 # Highlight the author in author lists? (true/false)
 highlight_name: false
